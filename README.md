@@ -1,1 +1,52 @@
 # DSA-Python
+
+Learning to think like an engineer, one problem at a time.
+
+## About
+
+This repository contains my solutions to Data Structures & Algorithms problems solved primarily using Python.
+
+The goal is not simply to collect accepted solutions, but to strengthen problem-solving skills, understand fundamental patterns, and build the analytical mindset required for software engineering.
+
+Problems are organized by topic to make learning and revision more structured.
+
+## Topics Covered
+
+* Arrays
+* Strings
+* Hashing
+* Two Pointers
+* Sliding Window
+* Binary Search
+* Linked Lists
+* Stacks
+* Queues
+* Trees
+* Graphs
+* Heaps
+* Backtracking
+* Dynamic Programming
+
+## Approach
+
+For every problem, I aim to:
+
+* Understand the problem thoroughly
+* Explore different approaches
+* Write clean and readable code
+* Analyze time and space complexity
+* Learn the underlying pattern rather than memorize the solution
+
+## Why This Repository Exists
+
+This repository serves as a record of my learning journey in Data Structures & Algorithms and my commitment to becoming a stronger software engineer.
+
+## Tech Stack
+
+* Python
+* Git
+* GitHub
+
+---
+
+*"Consistency compounds. One problem today becomes confidence tomorrow."*
