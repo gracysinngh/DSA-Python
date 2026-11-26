@@ -50,3 +50,15 @@ This repository serves as a record of my learning journey in Data Structures & A
 ---
 
 *"Consistency compounds. One problem today becomes confidence tomorrow."*
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/gracysinngh/DSA-Python/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/gracysinngh/DSA-Python/tree/master/0344-reverse-string) |
+<!---LeetCode Topics End-->
