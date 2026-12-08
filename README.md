@@ -61,4 +61,16 @@ This repository serves as a record of my learning journey in Data Structures & A
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/gracysinngh/DSA-Python/tree/master/0344-reverse-string) |
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
