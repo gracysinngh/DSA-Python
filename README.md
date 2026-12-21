@@ -56,6 +56,7 @@ This repository serves as a record of my learning journey in Data Structures & A
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/gracysinngh/DSA-Python/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/gracysinngh/DSA-Python/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/gracysinngh/DSA-Python/tree/master/0344-reverse-string) |
 ## String
@@ -67,6 +68,7 @@ This repository serves as a record of my learning journey in Data Structures & A
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/gracysinngh/DSA-Python/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/gracysinngh/DSA-Python/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/gracysinngh/DSA-Python/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python/tree/master/0217-contains-duplicate) |
 ## Hash Table
@@ -76,6 +78,7 @@ This repository serves as a record of my learning journey in Data Structures & A
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/gracysinngh/DSA-Python/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/gracysinngh/DSA-Python/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python/tree/master/0217-contains-duplicate) |
 ## Trie
