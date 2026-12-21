@@ -56,6 +56,7 @@ This repository serves as a record of my learning journey in Data Structures & A
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/gracysinngh/DSA-Python/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/gracysinngh/DSA-Python/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -64,6 +65,7 @@ This repository serves as a record of my learning journey in Data Structures & A
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/gracysinngh/DSA-Python/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
@@ -72,5 +74,6 @@ This repository serves as a record of my learning journey in Data Structures & A
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/gracysinngh/DSA-Python/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
