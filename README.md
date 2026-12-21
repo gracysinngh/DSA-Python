@@ -71,6 +71,7 @@ This repository serves as a record of my learning journey in Data Structures & A
 | [0015-3sum](https://github.com/gracysinngh/DSA-Python/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/gracysinngh/DSA-Python/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python/tree/master/0217-contains-duplicate) |
+| [0704-binary-search](https://github.com/gracysinngh/DSA-Python/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -85,4 +86,8 @@ This repository serves as a record of my learning journey in Data Structures & A
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/gracysinngh/DSA-Python/tree/master/0014-longest-common-prefix) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/gracysinngh/DSA-Python/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
