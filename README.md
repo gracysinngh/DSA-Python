@@ -90,4 +90,16 @@ This repository serves as a record of my learning journey in Data Structures & A
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/gracysinngh/DSA-Python/tree/master/0704-binary-search) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/gracysinngh/DSA-Python/tree/master/0070-climbing-stairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/gracysinngh/DSA-Python/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/gracysinngh/DSA-Python/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
